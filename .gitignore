@@ -1,0 +1,19 @@
+# Model weights and engine packs — download separately, never commit
+Models/
+packs/
+mtp/
+app/
+
+# Runtime noise
+logs/
+conversation-spill/
+*.log
+*.bak
+*.bak-*
+
+# Your own work, not part of the setup
+Workspace/
+
+# Anything the app/updater drops in here
+.caches/
+__pycache__/
